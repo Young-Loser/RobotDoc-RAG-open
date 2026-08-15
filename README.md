@@ -1,3 +1,5 @@
+
+
 # RobotDoc-RAG-open
 
 English | [简体中文](README.zh-CN.md)
@@ -118,7 +120,7 @@ This generates:
 ### 3. Build optimized training pairs
 
 ```bash
-python scripts/data_curation/build_retriever_trainset_v4.py
+python scripts/data_curation/build_large_retriever_trainset.py
 ```
 
 ### 4. Train the page retriever
